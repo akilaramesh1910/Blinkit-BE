@@ -59,7 +59,7 @@ export const addToCart = async(req, res) => {
 
 export const getCartItem = async (req, res) => {
     try {
-        const userId = req.body;
+        const userId = req.userId;
 
         const cartData = await CartProduct.find({
             userId: userId
@@ -84,7 +84,7 @@ export const updateCartItemQty = async (req, res) => {
         const userId = req.userId
         const { _id, qty } = req.body 
 
-        if(!_id || qty) {
+        if(!_id || !qty) {
             return res.status(400).json({
                 message: "Please provide the id and quantity",
                 error: true,

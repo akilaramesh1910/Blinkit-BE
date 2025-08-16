@@ -4,9 +4,9 @@ import { AddSubCategory, getSubCategory, updateSubCategory, deleteSubCategory } 
 
 const subCategory = Router()
 
-subCategory.post('/create', auth, AddSubCategory)
-subCategory.get('/get', getSubCategory)
-subCategory.put('/update', auth, updateSubCategory)
-subCategory.delete('/delete', auth, deleteSubCategory)
+subCategory.post('/create-subcategory', auth, AddSubCategory)
+subCategory.get('/get-subcategory', getSubCategory)
+subCategory.put('/update-subcategory', auth, updateSubCategory)
+subCategory.delete('/delete-subcategory', auth, deleteSubCategory)
 
 export default subCategory

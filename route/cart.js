@@ -8,6 +8,6 @@ const cartRouter = Router()
 cartRouter.post('/create', auth, addToCart)
 cartRouter.get('/get', auth, getCartItem)
 cartRouter.put('/update-qty', auth, updateCartItemQty)
-cartRouter.put('/delete-cart-item', auth, deleteCartItem)
+cartRouter.delete('/delete-cart-item', auth, deleteCartItem)
 
 export default cartRouter
